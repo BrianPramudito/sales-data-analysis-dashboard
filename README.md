@@ -1,27 +1,39 @@
+# 📊 Sales Data Analysis Dashboard
 
-# Sales Data Analysis & Dashboard
+Dashboard interaktif untuk menganalisis data penjualan menggunakan Python, Pandas, Matplotlib, dan Streamlit.
 
-## Deskripsi Proyek
+## 🌐 Live Demo
 
-Sales Data Analysis & Dashboard adalah proyek analisis data penjualan menggunakan Python. Proyek ini dibuat untuk mengolah data transaksi, menghitung pendapatan, menganalisis produk terlaris, dan menghasilkan laporan serta visualisasi penjualan.
+**Dashboard Online:**  
+https://sales-data-analysis-dashboard-cv6orzmef7dvi84r4btxgf.streamlit.app/
 
-## Tujuan Proyek
+## 📌 Fitur
 
-- Membaca data penjualan dari file CSV.
-- Menghitung total pendapatan.
-- Menghitung jumlah barang terjual.
-- Menentukan produk paling laris.
-- Membuat grafik penjualan.
-- Menghasilkan laporan penjualan dalam format CSV.
+- Menampilkan ringkasan transaksi penjualan.
+- Menghitung total barang terjual dan pendapatan.
+- Mengidentifikasi produk terlaris.
+- Menampilkan grafik jumlah barang terjual.
+- Menampilkan grafik pendapatan per produk.
+- Menyediakan filter berdasarkan produk.
+- Menampilkan tabel data penjualan.
 
-## Teknologi yang Digunakan
+## 🛠️ Teknologi
 
-- Python 3
+- Python
 - Pandas
 - Matplotlib
+- Streamlit
 - CSV
+- Git & GitHub
 
-## Struktur Folder
+## 📊 Hasil Analisis Data
+
+- Total transaksi: 10
+- Total barang terjual: 36
+- Total pendapatan: Rp36.700.000
+- Produk terlaris berdasarkan jumlah unit: Keyboard (10 unit)
+
+## 📁 Struktur Folder
 
 ```text
 sales-data-analysis-dashboard/
@@ -33,40 +45,35 @@ sales-data-analysis-dashboard/
 │   ├── grafik_penjualan.png
 │   └── laporan_penjualan.csv
 │
+├── app.py
 ├── main.py
-└── README.md
+├── README.md
+├── requirements.txt
+└── .gitignore
 ```
 
-## Hasil Analisis
+## ▶️ Cara Menjalankan
 
-| Indikator | Hasil |
-|---|---:|
-| Jumlah transaksi | 10 |
-| Total barang terjual | 36 |
-| Total pendapatan | Rp36.700.000 |
-| Produk terlaris | Keyboard |
-| Jumlah Keyboard terjual | 10 |
+1. Clone repository:
+   `git clone https://github.com/BrianPramudito/sales-data-analysis-dashboard.git`
 
-## Output Proyek
+2. Masuk ke folder proyek:
+   `cd sales-data-analysis-dashboard`
 
-1. `grafik_penjualan.png` – visualisasi jumlah barang terjual.
-2. `laporan_penjualan.csv` – laporan pendapatan setiap produk.
+3. Buat virtual environment:
+   `python -m venv .venv`
 
-## Cara Menjalankan Proyek
+4. Aktifkan virtual environment:
+   `.\.venv\Scripts\Activate.ps1`
 
-1. Pastikan Python sudah terinstal.
-2. Instal library yang diperlukan:
+5. Install library:
+   `pip install -r requirements.txt`
 
-```bash
-pip install pandas matplotlib
-```
+6. Jalankan dashboard:
+   `streamlit run app.py`
 
-3. Jalankan program:
+## 👨‍💻 Author
 
-```bash
-python main.py
-```
+Brian Pramudito
 
-## Status Proyek
-
-Completed – Project ini dibuat sebagai latihan dan portofolio pembelajaran Python Data Analysis.
+GitHub: https://github.com/BrianPramudito
