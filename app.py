@@ -106,6 +106,6 @@ else:
     st.subheader("Data Penjualan")
 
     st.dataframe(
-        data_filter,
-        use_container_width=True
-    )
+    data_filter,
+    width="stretch"
+)
